@@ -144,8 +144,9 @@ h3 {
 }
 
 h1 {
-  max-width: 11ch;
-  font-size: clamp(3rem, 7vw, 5.5rem);
+  max-width: 14ch;
+  font-size: clamp(2.5rem, 5vw, 4.1rem);
+  line-height: 1.08;
 }
 
 h2 {
@@ -167,8 +168,8 @@ dd {
 
 .hero-text {
   max-width: 620px;
-  margin: 22px 0 0;
-  font-size: 1.08rem;
+  margin: 18px 0 0;
+  font-size: 1rem;
 }
 
 .hero-actions,
@@ -368,7 +369,7 @@ dt {
   }
 
   h1 {
-    max-width: 12ch;
+    max-width: 15ch;
   }
 }
 
